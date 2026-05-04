@@ -1,0 +1,58 @@
+
+   @media (max-width: 600px) {
+    #task-list {
+        height: 60vh;
+        min-height: 60vh;
+        overflow-y: scroll;
+        flex: 0 1 0%;
+    }
+} 
+    body {
+      padding: 0px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #aff108;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 120vh;
+    }
+    .container {
+      width: 350px;
+      margin: 50px auto;
+      background: rgb(239, 18, 18);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 { text-align: center; }
+    input {
+      width: 70%;
+      padding: 8px;
+    }
+    button {
+      padding: 8px 12px;
+      margin-left: 5px;
+    }
+    ul { list-style: none; padding: 0; }
+    li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid #130707;
+    }
+    li.completed span {
+      text-decoration: line-through;
+      color: gray;
+    }
+    .filters button {
+      margin: 5px;
+      gap: 200;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
